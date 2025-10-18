@@ -14,3 +14,6 @@ El proyecto aplica este modelo para garantizar la **calidad técnica y la satisf
 - **Mantenibilidad:** Se observa la claridad del código, documentación técnica y facilidad de actualización sin afectar la estabilidad.  
 
 El modelo ISO/IEC 25010 permite así una **evaluación integral** del sistema Renard, abarcando tanto los aspectos técnicos del software como la **experiencia percibida por el usuario final**, asegurando un producto **confiable, robusto y de alta calidad.**
+--
+**Documento detallado con la información general del estandarizado utilizado para realizar las pruebas de calidad**
+ https://docs.google.com/document/d/193zZ8FL5LJaJoXoqbaUBOaqXpicUue5v/edit?usp=sharing&ouid=107119636534554176741&rtpof=true&sd=true
