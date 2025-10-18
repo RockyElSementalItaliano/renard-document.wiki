@@ -4,4 +4,4 @@ Esta sección contiene un informe, desarrollado con la herramienta **Power BI**,
 *  **Gráfica**: En ella se puede observar el promedio de nota recibida por sección.
 --
 
-Ingreso al reporte: LINK
+Ingreso al reporte: https://app.powerbi.com/groups/me/reports/895f762e-9000-4dfc-9a9b-974a5fe418d1/2dff7efb078a01263077?experience=power-bi
