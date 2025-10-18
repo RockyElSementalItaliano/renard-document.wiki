@@ -1,37 +1,39 @@
 # 🧪 Seguimiento y Evaluación de Pruebas de Calidad
 
-En este apartado se pueden visualizar todas las **pruebas realizadas hasta el momento**, sus **porcentajes de avance** y la **etapa actual** dentro del proyecto **Renard**.
+En este apartado se pueden visualizar todas las **pruebas realizadas**, sus **porcentajes de avance** y la **etapa actual** dentro del proyecto **Renard**, garantizando un monitoreo completo del proceso de aseguramiento de calidad.
 
 ---
 
 ## 📋 Gestión de Pruebas en Trello
 
-Para llevar un control efectivo del progreso, se utiliza la herramienta **[Trello](https://trello.com/invite/b/688f84b02bb755bd3e119f89/ATTI4aaf6edf7ed29052db024cee72db624e1E2E89F3/renard-movil)**, donde se ha implementado un **sprint de seguimiento** que permite visualizar el estado de cada prueba de calidad.
+Para llevar un control eficiente del progreso, se utiliza la herramienta **[Trello](https://trello.com/invite/b/688f84b02bb755bd3e119f89/ATTI4aaf6edf7ed29052db024cee72db624e1E2E89F3/renard-movil)**, donde se implementó un **sprint de seguimiento** que permite visualizar en tiempo real el estado de cada prueba.
 
-Las pruebas se clasifican en tres estados principales:
+Las pruebas se organizan en tres estados principales:
 
-- 🧩 **Testing:** Contiene todas las pruebas que se encuentran actualmente en ejecución.  
-- 🔄 **To Fix (Corregir):** Incluye las pruebas que no aprobaron en su primera ejecución. Estas se reprograman una vez corregidos los errores detectados.  
+- 🧩 **Testing:** Contiene todas las pruebas actualmente en ejecución.  
+- 🔄 **To Fix (Corregir):** Incluye las pruebas no aprobadas en su primera ejecución, las cuales se reprograman tras aplicar las correcciones necesarias.  
 - ✅ **Complete (Completas):** Agrupa todas las pruebas exitosas que superaron los criterios establecidos y fueron aprobadas.
 
-##  Diagramas de flujo 
+---
 
-En **Trello** dentro de cada tarjeta se agregaron las descripciones y además un diagrama de flujo para que sea más fácil su comprensión.
+## 📊 Diagramas de Flujo
 
-Link de todos los diagramas realizados: [https://drive.google.com/drive/folders/1p5bHK1ys5PBMgmmpECWs4gdY13taoPWN?usp=sharing](https://drive.google.com/drive/folders/1p5bHK1ys5PBMgmmpECWs4gdY13taoPWN?usp=sharing) 
+Cada tarjeta en **Trello** incluye descripciones detalladas y un **diagrama de flujo**, diseñado para facilitar la comprensión del proceso de prueba y su resultado.
+
+📁 **Repositorio de diagramas:**  
+👉 [Ver diagramas en Google Drive](https://drive.google.com/drive/folders/1p5bHK1ys5PBMgmmpECWs4gdY13taoPWN?usp=sharing)
 
 ---
 
 ## 🧠 Evaluación a través del Formulario de Calidad
 
-Para optimizar el proceso de recolección y análisis de resultados, se diseñó un **formulario automatizado en Google Forms**.  
-Este formulario permite evaluar cada criterio de calidad definido en el modelo **ISO/IEC 25010** mediante secciones organizadas y escalas de valoración.
+Para automatizar la evaluación de los resultados, se creó un **formulario en Google Forms** que recoge la información de manera estructurada y eficiente, basado en el modelo **ISO/IEC 25010**.
 
-### Estructura del Formulario
+### 📌 Estructura del Formulario
 
-- **Sección:** Indica la categoría o dimensión de calidad evaluada (por ejemplo, funcionalidad, rendimiento o usabilidad).  
-- **Criterio:** Describe el aspecto específico que se desea medir dentro de la sección.  
-- **Escala:** Permite calificar el nivel de cumplimiento de cada criterio según la siguiente tabla:
+- **📂 Sección:** Categoría o dimensión de calidad evaluada (ejemplo: funcionalidad, rendimiento o usabilidad).  
+- **🎯 Criterio:** Aspecto específico a medir dentro de la sección.  
+- **📈 Escala de Valoración:**
 
 | Valor | Nivel de cumplimiento |
 |:--:|:--|
@@ -41,6 +43,7 @@ Este formulario permite evaluar cada criterio de calidad definido en el modelo *
 | 4 | Cumple bien |
 | 5 | Cumple totalmente |
 
-- **Pregunta abierta:** Espacio destinado para comentarios o retroalimentación adicional de los evaluadores.
+- **💬 Pregunta abierta:** Espacio para observaciones o retroalimentación de los evaluadores.
 
-📎 **Formulario para evaluadores:** [https://forms.gle/2FkX9Eiv98vJewuaA](https://forms.gle/2FkX9Eiv98vJewuaA)
+📎 **Formulario para evaluadores:**  
+👉 [Acceder al formulario de calidad](https://forms.gle/2FkX9Eiv98vJewuaA)
