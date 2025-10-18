@@ -37,7 +37,3 @@ La evaluación cubre las **ocho características principales del estándar ISO/I
 - Generación de **reportes visuales en Power BI** que facilitan el análisis de resultados.  
 - Consolidación de una **metodología estándar** para futuras evaluaciones de calidad en proyectos similares.
 
----
-
-📘 **Documento de referencia sobre la aplicación del modelo ISO/IEC 25010:**  
-[📄 Ver documento detallado en Google Drive](https://docs.google.com/document/d/193zZ8FL5LJaJoXoqbaUBOaqXpicUue5v/edit?usp=sharing&ouid=107119636534554176741&rtpof=true&sd=true)
