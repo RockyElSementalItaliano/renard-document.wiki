@@ -14,6 +14,12 @@ Las pruebas se clasifican en tres estados principales:
 - 🔄 **To Fix (Corregir):** Incluye las pruebas que no aprobaron en su primera ejecución. Estas se reprograman una vez corregidos los errores detectados.  
 - ✅ **Complete (Completas):** Agrupa todas las pruebas exitosas que superaron los criterios establecidos y fueron aprobadas.
 
+##  Diagramas de flujo 
+
+En **Trello** dentro de cada tarjeta se agregaron las descripciones y además un diagrama de flujo para que sea más fácil su comprensión.
+
+Link de todos los diagramas realizados: [https://drive.google.com/drive/folders/1p5bHK1ys5PBMgmmpECWs4gdY13taoPWN?usp=sharing](https://drive.google.com/drive/folders/1p5bHK1ys5PBMgmmpECWs4gdY13taoPWN?usp=sharing) 
+
 ---
 
 ## 🧠 Evaluación a través del Formulario de Calidad
