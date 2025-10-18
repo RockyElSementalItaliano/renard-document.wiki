@@ -8,8 +8,8 @@
 |--------|------|
 | **Carlos Andrés Peña Buesaquillo** | Evaluador de Calidad / Coordinador |
 | **Yesid Alejandro Rudas López** | Analista de Usabilidad |
-| **Andrés Felipe González Ávila** | Desarrollador Frontend |
-| **Sergio Alejandro Leal Laguna** | Desarrollador Backend |
+| **Andrés Felipe González Ávila** | Desarrollador Backend |
+| **Sergio Alejandro Leal Laguna** | Desarrollador Frontend |
 | **Brayan Stivens Méndez Leal** | Documentador Técnico |
 
 ---
