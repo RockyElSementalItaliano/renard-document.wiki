@@ -1,29 +1,40 @@
-**En este apartado se podrán visualizar todas las pruebas que se han realizado hasta el momento, sus porcentajes y además en que etapa se encuentran dentro del proyecto.**
---
+# 🧪 Seguimiento y Evaluación de Pruebas de Calidad
 
-Se hizo uso de la herramienta **Trello** para realizar un sprint para poder tener un mayor control del estado en el cuál se establece en el momento la prueba.
+En este apartado se pueden visualizar todas las **pruebas realizadas hasta el momento**, sus **porcentajes de avance** y la **etapa actual** dentro del proyecto **Renard**.
 
-Al ser pruebas cuentan con tres estados:
+---
 
-* **Testing**: En esta parte se colocan todas las pruebas que se están realizando.
-* **Corregir**: Son pruebas que fueron realizadas y su sección no aprobó esta, se vuelve a reprogramar cuando se corrija la parte que genera error y se vuelve a realizar la prueba hasta que el resultado sea exitoso.
-* **Completo**: En esta sección van todas las pruebas realizadas que su resultado fue exitoso por eso se da el aprobado.
---
+## 📋 Gestión de Pruebas en Trello
 
-Link de enlace a la herramienta **Trello** para monitoreo de estados de las pruebas de calidad
-https://trello.com/invite/b/688f84b02bb755bd3e119f89/ATTI4aaf6edf7ed29052db024cee72db624e1E2E89F3/renard-movil
---
-Además para facilitar el proceso de evaluación se creo un formulario con el cuál se busca obtener de forma más eficiente los resultados de la siguiente forma:
-* **Sección**: En cada sección se especifica de que categoría es la prueba que se realiza.
-* **Criterio**: En esta se especifica que prueba se busca evaluar su resultado.
-* **Escala**: El fin de esta es dar una escala de resultado de las pruebas como lo son:
+Para llevar un control efectivo del progreso, se utiliza la herramienta **[Trello](https://trello.com/invite/b/688f84b02bb755bd3e119f89/ATTI4aaf6edf7ed29052db024cee72db624e1E2E89F3/renard-movil)**, donde se ha implementado un **sprint de seguimiento** que permite visualizar el estado de cada prueba de calidad.
 
-| Valor | Nivel de aprobación|
-| :-- |:--|
-|1.| No cumple |
-|2.|Cumple parcialmente |
-|3.| Cumple moderadamente |
-|4.| Cumple bien |
-|5.| Cumple totalmente |
+Las pruebas se clasifican en tres estados principales:
 
-* **Pregunta abierta**: Con esta se busca recibir retroalimentación por parte de los evaluadores.
+- 🧩 **Testing:** Contiene todas las pruebas que se encuentran actualmente en ejecución.  
+- 🔄 **To Fix (Corregir):** Incluye las pruebas que no aprobaron en su primera ejecución. Estas se reprograman una vez corregidos los errores detectados.  
+- ✅ **Complete (Completas):** Agrupa todas las pruebas exitosas que superaron los criterios establecidos y fueron aprobadas.
+
+---
+
+## 🧠 Evaluación a través del Formulario de Calidad
+
+Para optimizar el proceso de recolección y análisis de resultados, se diseñó un **formulario automatizado en Google Forms**.  
+Este formulario permite evaluar cada criterio de calidad definido en el modelo **ISO/IEC 25010** mediante secciones organizadas y escalas de valoración.
+
+### Estructura del Formulario
+
+- **Sección:** Indica la categoría o dimensión de calidad evaluada (por ejemplo, funcionalidad, rendimiento o usabilidad).  
+- **Criterio:** Describe el aspecto específico que se desea medir dentro de la sección.  
+- **Escala:** Permite calificar el nivel de cumplimiento de cada criterio según la siguiente tabla:
+
+| Valor | Nivel de cumplimiento |
+|:--:|:--|
+| 1 | No cumple |
+| 2 | Cumple parcialmente |
+| 3 | Cumple moderadamente |
+| 4 | Cumple bien |
+| 5 | Cumple totalmente |
+
+- **Pregunta abierta:** Espacio destinado para comentarios o retroalimentación adicional de los evaluadores.
+
+📎 **Formulario para evaluadores:** [https://forms.gle/2FkX9Eiv98vJewuaA](https://forms.gle/2FkX9Eiv98vJewuaA)
