@@ -3,4 +3,5 @@
 - [🎯 **Objetivo del Proyecto y Alcance**](Objetivo-del-Proyecto-y-Alcance)
 - [📋 **Resumen General**](Resumen-general)
 - [🧪 **Testing**](Testing)
+- [🧪 **Pruebas SonarQube**](Testing)
 - [🧾 **Reporte Formulario Checklist de Calidad – ISO/IEC 25010 – Proyecto Renard Web**](Reporte-Formulario-Checklist-de-Calidad-ISO-IEC-25010-–-Proyecto-Renard-Web)
