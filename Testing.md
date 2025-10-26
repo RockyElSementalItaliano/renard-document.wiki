@@ -1,49 +1,42 @@
-# 🧪 Seguimiento y Evaluación de Pruebas de Calidad
+# 🧪 Seguimiento y Evaluación de Pruebas de Calidad con SonarQube
 
-En este apartado se pueden visualizar todas las **pruebas realizadas**, sus **porcentajes de avance** y la **etapa actual** dentro del proyecto **Renard**, garantizando un monitoreo completo del proceso de aseguramiento de calidad.
+Este apartado documenta la **implementación técnica de SonarQube** en el proyecto **Renard**, así como el análisis de los resultados obtenidos durante el primer escaneo de calidad del código fuente.
 
----
-
-## 📋 Gestión de Pruebas en Trello
-
-Para llevar un control eficiente del progreso, se utiliza la herramienta **[Trello](https://trello.com/invite/b/688f84b02bb755bd3e119f89/ATTI4aaf6edf7ed29052db024cee72db624e1E2E89F3/renard-movil)**, donde se implementó un **sprint de seguimiento** que permite visualizar en tiempo real el estado de cada prueba.
-
-Las pruebas se organizan en tres estados principales:
-
-- 🧩 **Testing:** Contiene todas las pruebas actualmente en ejecución.  
-- 🔄 **To Fix (Corregir):** Incluye las pruebas no aprobadas en su primera ejecución, las cuales se reprograman tras aplicar las correcciones necesarias.  
-- ✅ **Complete (Completas):** Agrupa todas las pruebas exitosas que superaron los criterios establecidos y fueron aprobadas.
+La integración de SonarQube forma parte de la estrategia de **aseguramiento de la calidad del software (SQA)**, permitiendo medir métricas como mantenibilidad, duplicación, vulnerabilidades, cobertura de código y cumplimiento de estándares de desarrollo.
 
 ---
 
-## 📊 Diagramas de Flujo
+## ⚙️ Descripción General del Proceso
 
-Cada tarjeta en **Trello** incluye descripciones detalladas y un **diagrama de flujo**, diseñado para facilitar la comprensión del proceso de prueba y su resultado.
+El proceso de evaluación de calidad con SonarQube se desarrolló en tres fases principales:
 
-📁 **Repositorio de diagramas:**  
-👉 [Ver diagramas en Google Drive](https://drive.google.com/drive/folders/1p5bHK1ys5PBMgmmpECWs4gdY13taoPWN?usp=sharing)
+1. **Configuración del entorno:**  
+   - Instalación de **Docker**, **Java**, **Node.js** y el contenedor de **SonarQube**.  
+   - Creación del proyecto “Renard” dentro del panel de SonarQube y generación del token de acceso.  
+   - Configuración del archivo `sonar-project.properties` con los parámetros del análisis.  
+
+2. **Ejecución del análisis:**  
+   - Uso del comando `npx sonar-scanner` para iniciar el escaneo desde el entorno local.  
+   - Análisis de los módulos desarrollados en **Node.js**, **JavaScript** y **CSS**.  
+   - Comunicación directa con el servidor SonarQube en ejecución vía Docker.  
+
+3. **Revisión y seguimiento:**  
+   - Verificación de resultados en el panel web de SonarQube.  
+   - Identificación de *bugs*, *code smells*, vulnerabilidades y duplicaciones.  
+   - Documentación del proceso y registro de resultados para futuras iteraciones de mejora.
 
 ---
 
-## 🧠 Evaluación a través del Formulario de Calidad
+## 🧾 Documentación y Recursos
 
-Para automatizar la evaluación de los resultados, se creó un **formulario en Google Forms** que recoge la información de manera estructurada y eficiente, basado en el modelo **ISO/IEC 25010**.
+📘 **Formulario para evaluadores de calidad:**  
+👉 [Acceder al formulario de evaluación](https://forms.gle/2FkX9Eiv98vJewuaA)
 
-### 📌 Estructura del Formulario
+📄 **Informe técnico completo:** 
+👉 [Acceder al documento Word con la guía de instalación, configuración de SonarQube](https://forms.gle/2FkX9Eiv98vJewuaA)
 
-- **📂 Sección:** Categoría o dimensión de calidad evaluada (ejemplo: funcionalidad, rendimiento o usabilidad).  
-- **🎯 Criterio:** Aspecto específico a medir dentro de la sección.  
-- **📈 Escala de Valoración:**
+📄 **Análisis Resultados del Escaneo de calidad:** 
+👉 [Acceder al documento Word con los resultados del escaneo de SonarQube]
+(https://forms.gle/2FkX9Eiv98vJewuaA)
 
-| Valor | Nivel de cumplimiento |
-|:--:|:--|
-| 1 | No cumple |
-| 2 | Cumple parcialmente |
-| 3 | Cumple moderadamente |
-| 4 | Cumple bien |
-| 5 | Cumple totalmente |
 
-- **💬 Pregunta abierta:** Espacio para observaciones o retroalimentación de los evaluadores.
-
-📎 **Formulario para evaluadores:**  
-👉 [Acceder al formulario de calidad](https://forms.gle/2FkX9Eiv98vJewuaA)
