@@ -30,10 +30,10 @@ El proceso de evaluación de calidad con SonarQube se desarrolló en tres fases 
 ## 🧾 Documentación y Recursos
 
 📄 **Informe técnico completo:** 
-👉 [Acceder al documento Word con la guía de instalación, configuración de SonarQube](https://forms.gle/2FkX9Eiv98vJewuaA)
+👉 [Acceder al documento Word con la guía de instalación, configuración de SonarQube](https://docs.google.com/document/d/1UqO5QP-C6csbmAUZtKsJeF33OCrE0Prz/edit?usp=drive_link&ouid=110228569048914832767&rtpof=true&sd=true)
 
 📄 **Análisis Resultados del Escaneo de calidad:** 
 👉 [Acceder al documento Word con los resultados del escaneo de SonarQube]
-(https://forms.gle/2FkX9Eiv98vJewuaA)
+(https://docs.google.com/document/d/1xYu7GZ6ECoJo_oxxUbedFSHCYrgicxvX/edit?usp=drive_link&ouid=110228569048914832767&rtpof=true&sd=true)
 
 
