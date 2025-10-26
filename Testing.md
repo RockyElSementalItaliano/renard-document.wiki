@@ -29,9 +29,6 @@ El proceso de evaluación de calidad con SonarQube se desarrolló en tres fases 
 
 ## 🧾 Documentación y Recursos
 
-📘 **Formulario para evaluadores de calidad:**  
-👉 [Acceder al formulario de evaluación](https://forms.gle/2FkX9Eiv98vJewuaA)
-
 📄 **Informe técnico completo:** 
 👉 [Acceder al documento Word con la guía de instalación, configuración de SonarQube](https://forms.gle/2FkX9Eiv98vJewuaA)
 
