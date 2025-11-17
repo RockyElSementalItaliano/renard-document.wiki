@@ -4,4 +4,4 @@
 2. [🧾 **Reporte Formulario Checklist de Calidad – ISO/IEC 25010 – Proyecto Renard Web**](Reporte-Formulario-Checklist-de-Calidad-ISO-IEC-25010-–-Proyecto-Renard-Web)
 3. [📋 **Resumen General**](Resumen-general)
 4. [🧪 **Testing**](Testing)
-5. [ **Manual de Instalación**](Manual de instalación para App Móvil)
+5. [**Manual de Instalación**](Manual de instalación para App Móvil)
