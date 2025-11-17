@@ -1,4 +1,4 @@
-# 🧩 Aplicación del Modelo ISO/IEC 25010 en el Proyecto Web Renard
+# 🧩 Aplicación del Modelo ISO/IEC 25010 en el Proyecto Renard
 
 ---
 
