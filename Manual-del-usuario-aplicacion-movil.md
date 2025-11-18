@@ -8,7 +8,7 @@
 ## **2. Inicio de Sesión y Registro**
 
 ### **Pantalla de Inicio de Sesión**
-https://login.jpeg/
+![login](https://github.com/user-attachments/assets/00758add-4475-46e7-b3d3-35bb1a29e618)
 
 **Pasos:**
 
@@ -32,7 +32,7 @@ https://login.jpeg/
 ***
 
 ## **3. Pantalla de Inicio**
-https://inicio.jpeg/
+![inicio](https://github.com/user-attachments/assets/8cf670aa-b037-44b7-81f5-7d26d3ce75c8)
 
 **Funcionalidades:**
 
@@ -49,7 +49,7 @@ https://inicio.jpeg/
 ## **4. Explorar Restaurantes**
 
 ### **Lista de Restaurantes**
-https://restaurantes.jpeg/
+![restaurantes](https://github.com/user-attachments/assets/d4027490-3239-41cc-8335-85fe996bb9ff)
 
 **Pasos:**
 
@@ -60,7 +60,7 @@ https://restaurantes.jpeg/
 3. Selecciona un restaurante para ver más detalles.
 
 ### **Sucursales de un Restaurante**
-https://sucursal_restaurantes.jpeg/
+![sucursal restaurantes](https://github.com/user-attachments/assets/f11e549c-d14a-4f8c-ad66-4fde64b9fc9a)
 
 **Pasos:**
 
@@ -69,7 +69,7 @@ https://sucursal_restaurantes.jpeg/
 2. Selecciona una sucursal para continuar con la reserva.
 
 ### **Menú de Platos**
-https://platos_restaurante.jpeg/
+![platos restaurante](https://github.com/user-attachments/assets/a65fc44b-551e-44e2-9a5c-0700e80ae9e4)
 
 **Pasos:**
 
@@ -80,7 +80,7 @@ https://platos_restaurante.jpeg/
 ## **5. Realizar una Reserva**
 
 ### **Pantalla de Reserva**
-https://vista_reservar.jpeg/
+![vista reservar](https://github.com/user-attachments/assets/5f3494cc-b41e-4301-a8b8-0d265d9d4bca)
 
 **Pasos:**
 
@@ -89,7 +89,7 @@ https://vista_reservar.jpeg/
 2. Elige un restaurante de la lista.
 
 ### **Crear Reservación**
-https://reservar.jpeg/
+![reservar](https://github.com/user-attachments/assets/06ff304d-f421-48eb-b68d-52c6751d2e05)
 
 **Pasos:**
 
@@ -104,7 +104,7 @@ https://reservar.jpeg/
 5. Presiona **"Guardar Reservación"**.
 
 ### **Confirmación**
-https://sucursal_reserva.jpeg/
+![sucursal reserva](https://github.com/user-attachments/assets/1028a496-7c31-43d8-83b6-a49649079f8b)
 
 * Al guardar, verás el mensaje: **"Reservación creada con éxito"**.
 ***
@@ -112,7 +112,7 @@ https://sucursal_reserva.jpeg/
 
 
 ### **Historial de Reservas**
-https://mis_reservas.jpeg/
+![mis reservas](https://github.com/user-attachments/assets/4c454be2-0f21-4a23-9747-cb0ca76e8702)
 
 **Pasos:**
 
@@ -125,7 +125,7 @@ https://mis_reservas.jpeg/
 ## **7. Perfil de Usuario**
 
 ###Ver y Editar Perfil
-https://perfil.jpeg/
+![perfil](https://github.com/user-attachments/assets/d6c8edd2-d265-490c-ab33-ac4500186c83)
 
 **Pasos:**
 
@@ -151,7 +151,7 @@ https://perfil.jpeg/
 ## **8. Configuración**
 
 ### **Pantalla de Configuración**
-https://configuracion.jpeg/
+![configuracion](https://github.com/user-attachments/assets/2d3e1f99-17a3-431b-b3ca-c1be055d83fb)
 
 **Opciones disponibles:**
 
@@ -166,7 +166,7 @@ https://configuracion.jpeg/
 ## **9. Navegación y Menús**
 
 ### **Menú Principal**
-https://navbar.jpeg/
+![navbar](https://github.com/user-attachments/assets/b560c1d9-6ad0-46c3-935a-314fb80c7cda)
 
 Secciones:
 
