@@ -124,7 +124,7 @@
 ***
 ## **7. Perfil de Usuario**
 
-###Ver y Editar Perfil
+### Ver y Editar Perfil
 ![perfil](https://github.com/user-attachments/assets/d6c8edd2-d265-490c-ab33-ac4500186c83)
 
 **Pasos:**
