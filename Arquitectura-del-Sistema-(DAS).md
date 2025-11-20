@@ -79,11 +79,11 @@ Actualmente, los restaurantes enfrentan la ineficiencia y los errores derivados 
 
 ## 4. Objetivos
 
-* ### 4.1 Objetivo General
+### 4.1 Objetivo General
 
 Optimizar la planificación operativa y elevar la experiencia inicial del comensal en restaurantes, mediante el desarrollo de un sistema digital integral de agendamiento anticipado y gestión de menús, eliminando la ineficiencia de los procesos manuales.
 
-* ### 4.2 Objetivos Específicos
+### 4.2 Objetivos Específicos
 
 Los objetivos específicos del proyecto, orientados a la implementación y métricas de negocio, son:
 
@@ -95,7 +95,38 @@ Los objetivos específicos del proyecto, orientados a la implementación y métr
 
 ## 5. Propuesta Arquitectónica
 
-* #### 5.1. Estilo y Patrones Arquitectónicos
-* #### 5.2. Vista Lógica (Diagrama de Componentes o de Clases)
-* #### 5.3. Vista de Implementación (Despliegue)
-* #### 5.4. Requisitos y Atributos de Calidad
+### 5.1. Estilo y Patrones Arquitectónicos
+
+1. Se propone una Arquitectura de Tres Capas (Three-Tier Architecture), que es escalable, mantenible y adecuada para separar las responsabilidades del sistema web y móvil.
+
+2. Patrón Dominante: Modelo-Vista-Controlador (MVC), aplicado en las interfaces Web y API para estructurar la lógica de la aplicación.
+
+
+Estilo: API RESTful para la comunicación entre el Frontend (Web/Móvil) y el Backend
+
+### 5.2. Vista Lógica (Diagrama de Componentes o de Clases)
+
+### **Arquitectura de Componentes**
+
+La solución se estructura en capas lógicas que interactúan mediante API RESTful:
+
+| Capa | Descripción | Responsabilidades Clave |
+| :--- | :--- | :--- |
+| **🎨 Interfaz de Usuario** | Frontend web y móvil para clientes y administradores | Formularios de reservas, dashboard de gestión, visualización de disponibilidad |
+| **⚙️ Lógica de Negocio** | Backend con reglas de negocio y validaciones | Gestión completa de reservas, asignación de mesas, administración de menús |
+| **💾 Acceso a Datos** | Capa de abstracción para persistencia | Operaciones CRUD sobre usuarios, reservas, mesas y elementos del menú |
+| **🗄️ Base de Datos** | Almacenamiento persistente de información | Conservación de todos los datos del sistema de manera estructurada |
+
+### 5.3. Vista de Implementación (Despliegue)
+
+La solución se desplegará utilizando un enfoque de Nube (Cloud) para garantizar la estabilidad y la escalabilidad.
+
+* **Servidor de Aplicaciones (Backend):** Servidores en la nube (ej. AWS EC2, Google Cloud) que ejecutan la lógica de negocio (Node.js/Express) y exponen la API REST.
+
+* **Base de Datos (BD):** Se recomienda usar un servicio de BD gestionado (ej. Amazon RDS o Google Cloud SQL) con MySQL para garantizar la estabilidad y confiabilidad.
+
+* **Frontend (Web):** Alojado en servicios de almacenamiento estático (ej. AWS S3 o Firebase Hosting).
+
+* **Aplicación Móvil:* Distribuida a través de tiendas oficiales (Google Play y posiblemente App Store).
+
+### 5.4. Requisitos y Atributos de Calidad
