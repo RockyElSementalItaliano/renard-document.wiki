@@ -119,14 +119,207 @@ La solución se estructura en capas lógicas que interactúan mediante API RESTf
 
 ### 5.3. Vista de Implementación (Despliegue)
 
-La solución se desplegará utilizando un enfoque de Nube (Cloud) para garantizar la estabilidad y la escalabilidad.
+**Entorno de Producción:**
 
-* **Servidor de Aplicaciones (Backend):** Servidores en la nube (ej. AWS EC2, Google Cloud) que ejecutan la lógica de negocio (Node.js/Express) y exponen la API REST.
+* **OS:** `Debian 13.1.0 Trixie`
 
-* **Base de Datos (BD):** Se recomienda usar un servicio de BD gestionado (ej. Amazon RDS o Google Cloud SQL) con MySQL para garantizar la estabilidad y confiabilidad.
+* **Virtualización:** `VirtualBox 6.1+`
 
-* **Frontend (Web):** Alojado en servicios de almacenamiento estático (ej. AWS S3 o Firebase Hosting).
+* **Servicios:** `MariaDB + Node.js + Express`
 
-* **Aplicación Móvil:* Distribuida a través de tiendas oficiales (Google Play y posiblemente App Store).
+**Flujo de despliegue:**
+
+#### Secuencia exacta del plan de implantación
+`1. su -  # Contraseña: adminroot`
+
+`2. sudo apt update && sudo apt upgrade -y`
+
+`3. curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -`
+
+`4. sudo apt install -y nodejs mariadb-server git vim`
+
+`5. sudo systemctl enable mariadb && sudo systemctl restart mariadb`
+
+`6. mysql -u root -p -e "CREATE DATABASE renard_db;"`
+
+`7. mysql -u root -p -e "CREATE USER 'renard_user'@'localhost' IDENTIFIED BY 'adminroot';"`
+
+`8. mysql -u root -p -e "GRANT ALL PRIVILEGES ON renard_db.* TO 'renard_user'@'localhost';"`
+
+`9. mysql -u root -p -e "FLUSH PRIVILEGES;"`
+
+`10. mysql -u renard_user -p renard_db < renard_db.sql`
+
+`11. cd renard_oficial/backend && node src/config/db/connect.js`
 
 ### 5.4. Requisitos y Atributos de Calidad
+
+**Disponibilidad:** 98.5% (mantenimientos fuera de horario pico)
+
+**Rendimiento:**
+
+* Respuesta API < 800ms
+
+* Carga interfaz < 4 segundos
+
+* Soporte para 50 usuarios concurrentes (escala VirtualBox)
+
+**Seguridad:**
+
+* Autenticación JWT + bcrypt
+
+* CORS configurado para dominios específicos
+
+* Variables de entorno con dotenv
+
+* Sanitización de inputs SQL injection
+
+**Escalabilidad:**
+
+* Arquitectura modular para futuros microservicios
+
+* MariaDB con índices optimizados para consultas de reservas
+
+* Configuración VirtualBox escalable (4GB RAM → 8GB)
+
+## 6. Definiciones Técnicas
+
+### 6.1. Lenguajes de Programación y Frameworks
+
+**Backend:**
+
+* **Lenguaje:** JavaScript (Node.js v18+ LTS)
+
+* **Framework:** Express.js 4.18+
+
+* **Base de Datos:** mysql2 para MariaDB
+
+* **Autenticación:** JWT + bcryptjs
+
+* **Variables:** dotenv para configuración
+
+**Frontend Web:**
+
+* **Estructura:** HTML5 semántico
+
+* **Estilos:** CSS3 responsive
+
+* **Interactividad:** JavaScript ES6+
+
+* **HTTP Client:** Fetch API nativa
+
+**Infraestructura:**
+
+**Virtualización:** VirtualBox 6.1+
+
+**Sistema Operativo:** Debian 13.1.0
+
+**Gestor Servicios:** systemd
+
+### 6.2. Lenguaje de Programación de Base de Datos
+
+**SGBD:** MariaDB 11.8.3
+**Lenguaje:** SQL estándar ANSI
+
+**Características:**
+
+* Transacciones ACID completas
+
+* Motores de almacenamiento InnoDB
+
+* Índices B-tree para búsquedas rápidas
+
+* Foreign keys con integridad referencial
+
+### 6.3 Extensiones y Librerias Requeridas
+
+**Backend (package.json)**
+
+Librería | Versión | Función en el Proyecto | Categoría
+-- | -- | -- | --
+express | 4.18.2 | Framework principal para construir la API RESTful. Es el núcleo del servidor. | Núcleo
+mysql2 | 3.6.0 | Cliente de MySQL para conectar la aplicación Node.js a la base de datos relacional. | Base de Datos
+cors | 2.8.5 | Permite o restringe las peticiones de recursos desde un dominio diferente (crucial para conectar el frontend/móvil con el backend). | Comunicaciones
+dotenv | 16.3.1 | Carga variables de entorno (claves secretas, puertos, credenciales de BD) desde un archivo .env para mayor seguridad. | Seguridad/Configuración
+jsonwebtoken | 9.0.2 | Crea y verifica tokens JWT para la autenticación de usuarios (Administradores y Clientes). | Seguridad/Auth
+bcryptjs | 2.4.3 | Algoritmo de hashing para cifrar y proteger las contraseñas de los usuarios antes de guardarlas en la base de datos. | Seguridad/Cifrado
+
+**Frontend:**
+
+* APIs nativas del navegador (Fetch, LocalStorage)
+
+* CSS Grid/Flexbox para layouts responsive
+
+* Date API para manejo de fechas
+
+## 7. Requisitos de Hardware y Despliegue
+
+**VirtualBox - Especificaciones Tecnicas**
+
+Componente | Especificación
+-- | --
+Sistema Operativo | Debian 13.1.0 amd64
+Memoria RAM | 4GB base (escalable a 8GB)
+Procesador | 4 cores virtuales
+Almacenamiento | 20GB disco dinámico VDI
+Configuración de Red | Adaptador Puente + Red Interna
+Memoria de Video | 16MB VMSVGA
+
+**Configuración de Servicios:**
+
+Servicio | Tecnología
+-- | --
+Servidor Web | Node.js + Express.js
+Base de Datos | MariaDB 11.8.3
+Acceso Remoto | SSH server
+Gestión de Servicios | systemd
+
+**Monitoreo:**
+
+Componente | Comando/Ubicación
+-- | --
+Logs de Base de Datos | /var/log/mysql/error.log
+Estado de Servicios | systemctl status mariadb
+Verificación de BD | mysql -u renard_user -p -e "SHOW DATABASES;"
+
+## 8. Consideraciones
+
+**Técnicas:**
+
+* CORS configurado para frontend-backend communication
+
+* Pool de conexiones mysql2 para performance
+
+* Variables de entorno para credenciales BD (.env)
+
+* Validación de datos en ambos lados (frontend/backend)
+
+**Operacionales:**
+
+* Backup manual de base de datos mediante mysqldump
+
+*Verificación estado servicios con systemctl
+
+* Testing conexión BD con node src/config/db/connect.js
+
+* Documentación de configuración en wiki GitHub
+
+**Seguridad:**
+
+* **Contraseñas segregadas:** adminroot (root) ≠ developer (usuario)
+
+* **Usuario BD dedicado:** renard_user con permisos específicos
+
+* **Acceso localhost:** MariaDB configurado solo para conexiones locales
+
+* **Actualizaciones:** sudo apt update regular
+
+**Limitaciones Conocidas:**
+
+* **Monolítico:** Arquitectura actual no permite escalado independiente
+
+* **Virtualizado:** Dependencia de recursos VirtualBox
+
+* **Manual:** Proceso de despliegue requiere intervención manual
+
+* **Backups:** No automatizados en versión actual
