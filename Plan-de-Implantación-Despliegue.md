@@ -94,16 +94,16 @@ Carpetas Compartidas (Shared Folders) | Carpetas Compartidas | None
 
 ## **INSTALACIÓN DE DEBIAN 13**
 
-1. Iniciar desde ISO
-2. Configurar red (DHCP)
-3. Establecer contraseñas:
-   * Root password
-   * Usuario: admin
-4. Particionado automático
-5. Seleccionar paquetes:
-   * SSH server
-   * System utilities
-6. Reiniciar sistema
+* Iniciar desde ISO
+* Configurar red (DHCP)
+* Establecer contraseñas:
+   * **Root:** `password`
+   * **Usuario:** `admin`
+* Particionado automático
+* Seleccionar paquetes:
+   * `SSH server`
+   * `System utilities`
+* Reiniciar sistema
 
 ## **COMANDOS EJECUTADOS:**
 
@@ -156,5 +156,64 @@ Reiniciar Servicio | Reiniciar el servicio de MariaDB | sudo systemctl restart m
 Monitorear Logs | Ver logs en tiempo real del servicio | sudo tail -f /var/log/mysql/error.log
 Importación de Datos | Seleccionar la base de datos destino | USE renard_db;
 Importación de Datos | Importar datos desde archivo SQL (desde terminal) | mysql -u renard_user -p renard_db < renard_db.sql
+
+## **PROYECTO Node.js**
+
+#### 1. Importar el proyecto en la máquina virtual del proyecto en el Navegador 
+
+<img width="901" height="479" alt="image" src="https://github.com/user-attachments/assets/7518617b-06e7-4474-a5e6-08f679517cb1" />
+
+
+## 2. **Ingresar a Github y descargar el zip del proyecto**
+
+<img width="901" height="448" alt="image" src="https://github.com/user-attachments/assets/2cf5292e-b47b-4a7f-bc57-2a91c4fbf159" />
+
+## 3. **ingresar a la terminal**
+
+<img width="900" height="526" alt="image" src="https://github.com/user-attachments/assets/4a717ad9-c62e-4cc7-b4bd-a993da221399" />
+
+## 4. **Ingresar a la carpeta de descargas con los siguientes comandos**
+
+* **Para mirar los directorios:**
+`la -ls`
+
+* **Buscamos el nombre de la carpeta de descargas:**
+`cd Descargas`
+
+<img width="801" height="464" alt="image" src="https://github.com/user-attachments/assets/eb296b23-3854-4fa1-8fa0-bd9c8d6fbcce" />
+
+* **Descomprimir:**
+`unzip renard_oficial-main.zip`
+
+* **Abrir en Vs Code el proyecto**
+
+<img width="901" height="522" alt="image" src="https://github.com/user-attachments/assets/beb45deb-b86a-4dab-9e3f-7e06973035a6" />
+
+* **Ingresamos a el archivo `connect.js` en la terminal de Vs Code:**
+* `cd renard_oficial/backend`
+
+Esto con la intención de configurar la conexión base hacia la base de datos y realizar un Test.
+
+* **Ejecutamos el siguiente comando para verificar nuestro proyecto con la conexion a la base de datos:**
+`node src/config/db/connect.js`
+
+<img width="773" height="449" alt="image" src="https://github.com/user-attachments/assets/ee2618ec-a9d8-478d-a542-645724daefe1" />
+
+## **Demas configuraciones**
+
+* `app.js`
+
+<img width="568" height="595" alt="image" src="https://github.com/user-attachments/assets/840aa553-05db-41c9-8c9c-26bceb88f032" />
+
+<img width="731" height="606" alt="image" src="https://github.com/user-attachments/assets/79fd50b9-f004-42fb-867b-313da6422ea1" />
+
+<img width="590" height="605" alt="image" src="https://github.com/user-attachments/assets/b22ed499-3ff9-4181-bd4c-b2829454c3bd" />
+
+<img width="848" height="248" alt="image" src="https://github.com/user-attachments/assets/e8c5e6fa-6392-44c6-9fcb-812e8b3a53b4" />
+
+
+* `.env`
+
+<img width="901" height="442" alt="image" src="https://github.com/user-attachments/assets/2ad0112b-d36f-4210-bfe9-d254a165bcc7" />
 
 
