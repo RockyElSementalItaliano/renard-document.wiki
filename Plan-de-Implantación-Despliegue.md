@@ -64,8 +64,9 @@ MariaDB - Sistema de gestión de bases de datos Versión: 11.8.3
 * ISO: debian-13.1.0-amd64-netinst
 
 ## **PAQUETES A INSTALAR:**
-• SSH server
-• Standard system utilities
+
+* SSH server
+* Standard system utilities
 
 
 Categoría | Parámetro | Valor
