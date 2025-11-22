@@ -9,4 +9,4 @@
 - [🧾 **Manual del Usuario App Móvil**](Manual-del-usuario-aplicación-móvil)
 - [🧾 **Plan de Implantación/Despliegue**](plan-de-implantación)
 - [🧾 **Arquitectura del Sistema**](arquitectura-del-sistema)
-- [🧾 **Acta de Capacitación**](arquitectura-del-sistema)
+- [🧾 **Capacitación Virtual**](capacitacion-virtual)
