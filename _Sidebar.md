@@ -1,5 +1,5 @@
 - [🏠 **Home**](Home)
-- [📑 **Índice**](Índice)
+- [📑 **Índice**](Indice)
 - [🎯 **Objetivo del Proyecto y Alcance**](Objetivo-del-Proyecto-y-Alcance)
 - [📋 **Resumen General**](Resumen-general)
 - [🧪 **Testing**](Testing)
