@@ -7,6 +7,6 @@
 - [🧾 **Reporte Formulario Checklist de Calidad – ISO/IEC 25010 – Proyecto Renard Web**](Reporte-Formulario-Checklist-de-Calidad-ISO-IEC-25010-–-Proyecto-Renard-Web)
 - [🧾 **Manual de instalación App Móvil**](Manual-de-instalación-Aplicación-Móvil)
 - [🧾 **Manual del Usuario App Móvil**](Manual-del-usuario-aplicación-móvil)
-- [🧾 **Plan de Implantación/Despliegue**](plan-de-implantación)
+- [🧾 **Plan de Implantación/Despliegue**](plan-de-implantacion)
 - [🧾 **Arquitectura del Sistema**](arquitectura-del-sistema)
 - [🧾 **Capacitación Virtual**](capacitacion-virtual)
