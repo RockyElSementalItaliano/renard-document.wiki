@@ -1,6 +1,6 @@
-## 📊 Reporte de Resultados – Power BI
+## 📊 Reporte de Resultados – Hoja de Calculo
 
-Esta sección presenta un **informe interactivo** desarrollado con la herramienta **Power BI**, el cual muestra los resultados obtenidos tras la ejecución de las pruebas de calidad del proyecto.  
+Esta sección presenta un **informe interactivo** desarrollado con la herramienta **Hoja de Calculo**, el cual muestra los resultados obtenidos tras la ejecución de las pruebas de calidad del proyecto.  
 El reporte permite analizar de manera clara y visual los principales indicadores evaluados.
 
 ### 📈 Contenido del Reporte
@@ -12,4 +12,4 @@ El reporte permite analizar de manera clara y visual los principales indicadores
 
 ### 🔗 Acceso al Reporte
 Puedes consultar el informe completo en el siguiente enlace:  
-👉 [**Ver reporte en Power BI**](https://app.powerbi.com/links/Vv6SE3bFc0?ctid=2bac32fd-d9a2-40d9-a272-3a35920f5607&pbi_source=linkShare)
+👉 [**Ver reporte en Hoja de Calculo**](https://docs.google.com/spreadsheets/d/1lIHRrFGP4sn6yW1QDav-t-0Iz7MeZi5Q4eSoz9qjNCE/edit?usp=sharing)
