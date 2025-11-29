@@ -8,5 +8,6 @@
 - [🧾 **Manual de instalación App Móvil**](Manual-de-instalación-Aplicación-Móvil)
 - [🧾 **Manual del Usuario App Móvil**](Manual-del-usuario-aplicación-móvil)
 - [🧾 **Plan de Implantación/Despliegue**](plan-de-implantacion)
+- [🧾 **Plan de Migración**](plan-de-migracion)
 - [🧾 **Arquitectura del Sistema**](arquitectura-del-sistema)
 - [🧾 **Capacitación Virtual**](capacitacion-virtual)
