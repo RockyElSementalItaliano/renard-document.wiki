@@ -11,3 +11,4 @@
 - [🧾 **Plan de Migración**](plan-de-migracion)
 - [🧾 **Arquitectura del Sistema**](arquitectura-del-sistema)
 - [🧾 **Capacitación Virtual**](capacitacion-virtual)
+- [   **Plan de pruebas**](plan-de-pruebas)
